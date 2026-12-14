@@ -8,7 +8,7 @@
     "description": "upload.plugin.description"
   },
   "scripts": {
-    "test": "echo \"no tests yet\""
+    "test": "node test/image-manipulation.js"
   },
   "dependencies": {
     "byte-size": "^6.2.0",
